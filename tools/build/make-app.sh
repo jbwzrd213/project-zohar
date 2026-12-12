@@ -151,7 +151,7 @@ cat > "$APP/Contents/Info.plist" <<EOF
 <dict>
   <key>CFBundleName</key><string>Zohar</string>
   <key>CFBundleDisplayName</key><string>Project Zohar</string>
-  <key>CFBundleIdentifier</key><string>local.zohar.app</string>
+  <key>CFBundleIdentifier</key><string>io.github.Opokxeno.zohar</string>
   <key>CFBundleExecutable</key><string>zohar</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleVersion</key><string>$VERSION</string>
